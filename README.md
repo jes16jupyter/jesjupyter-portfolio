@@ -7,7 +7,7 @@ Co-founder of [Taichi Audit](https://taichiaudit.com/) · Core Member of [DeFiHa
 My work spans competitive audits, private engagements, open-source contributions, and source-level security research.
 
 - **443 recorded High/Critical and Medium findings** across public competitions and private security reviews
-- **9 recorded first-place finishes**, including Coinbase SpendPermission, Arcade.xyz, and OneWorld
+- **10 recorded first-place finishes**, including Coinbase SpendPermission, Arcade.xyz, and OneWorld
 - **10+ additional Solana engagements under NDA**
 - Recurring collaborations with Cyfrin, Pashov Audit Group, Fuzzland, Plainshift, Burra Sec, Failsafe, and yAudit
 - Stack: 🟦 Solidity / EVM · 🟩 Solana / Rust · 🟧 Move · 🟪 Cairo · 🟨 Daml / Canton · Go · ZK
@@ -66,6 +66,7 @@ My work spans competitive audits, private engagements, open-source contributions
 | Cantina | Arcade.xyz | 🏆 **1st** | Lending | 🟦 Solidity / EVM | 2 Medium, including 1 solo | [Leaderboard](https://cantina.xyz/code/c2e31b04-fbb2-4355-80ef-141d58b6e0cc/overview/leaderboard) |
 | Cantina | Coinbase SpendPermission | 🏆 **1st** | Smart wallet | 🟦 Solidity / EVM | Low-severity review winner | [Leaderboard](https://cantina.xyz/code/6837e02a-0a87-4577-a047-4e1ea71cff01/overview/leaderboard) |
 | CodeHawks | OneWorld | 🏆 **1st** | Marketplace / DAO | 🟦 Solidity / EVM | 1 High, 1 Medium | [Leaderboard](https://codehawks.cyfrin.io/contests/cm2mxcaoo000112pvkwt2nb8u) |
+| CODESPECT | EBSI Licence Registry | 🏆 **1st** | DAO | 🟦 Solidity / EVM | 3 Low | - |
 | Cantina | Usual Pegasus | 🥈 **2nd** | Order book / DEX | 🟦 Solidity / EVM | 1 Medium | [Leaderboard](https://cantina.xyz/code/31a752e3-8ece-49b3-a9ee-d7294c659340/overview/leaderboard) |
 | Code4rena | Badger eBTC Zap Router | 🥈 **2nd** | Lending | 🟦 Solidity / EVM | 1 Medium | [Report](https://code4rena.com/audits/2024-06-ebtc-zap-router) |
 | Cantina | Coinbase EIP-7702 Proxy | 🥈 **2nd** | Smart wallet | 🟦 Solidity / EVM | 1 Medium | [Leaderboard](https://cantina.xyz/code/b0a948cd-c861-4807-b36e-d680d82598bf/overview/leaderboard) |
@@ -147,9 +148,11 @@ The engagements below include independent work, guest-auditor roles, and reviews
 | [Securitize SVM Vault Registrar SPL ACL](https://www.securitize.io/) | Cyfrin | Oracle | 🟩 Solana / Rust | 0 | 0 | 2 | — |
 | [Securitize BUIDL-I Deploy Diff](https://www.securitize.io/) | Cyfrin | RWA | 🟩 Solana / Rust | 0 | 0 | 0 | — |
 | Private | Cyfrin | RWA | 🟩 Solana / Rust | 0 | 2 | 5 | — |
-| [Securitize BUIDL-I Deploy Diff](https://www.securitize.io/) | Cyfrin | RWA | 🟩 Solana / Rust | 0 | 0 | 0 | — |
+| [Securitize Diff](https://www.securitize.io/) | Cyfrin | RWA | 🟩 Solana / Rust | 0 | 0 | 0 | — |
 | OKUMoney | Cyfrin | RWA | 🟩 Solana / Rust | 0 | 0 | 1 | — |
 | Eco-Real | Cyfrin | ERC-20 | 🟦 Solidity / EVM | 0 | 0 | 1 | — |
+| Private | Cyfrin | Payment | 🟩 Solana / Rust | 0 | 0 | 0 | — |
+| [Securitize Jump Router Diff](https://www.securitize.io/) | Cyfrin | RWA | 🟩 Solana / Rust | 0 | 0 | 0 | — |
 
 
 ### Burra Sec
