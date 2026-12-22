@@ -6,7 +6,7 @@ Co-founder of [Taichi Audit](https://taichiaudit.com/) · Core Member of [DeFiHa
 
 My work spans competitive audits, private engagements, open-source contributions, and source-level security research.
 
-- **443 recorded High/Critical and Medium findings** across public competitions and private security reviews
+- **448 recorded High/Critical and Medium findings** across public competitions and private security reviews
 - **10 recorded first-place finishes**, including Coinbase SpendPermission, Arcade.xyz, and OneWorld
 - **10+ additional Solana engagements under NDA**
 - Recurring collaborations with Cyfrin, Pashov Audit Group, Fuzzland, Plainshift, Burra Sec, Failsafe, and yAudit
@@ -51,10 +51,10 @@ My work spans competitive audits, private engagements, open-source contributions
 
 | Category | High / Critical | Medium | H/M Total |
 |---|---:|---:|---:|
-| Public competitions | 36 | 76 | 112 |
+| Public competitions | 36 | 80 | 116 |
 | Secure3 | 4 | 20 | 24 |
-| Private engagements | 101 | 206 | 307 |
-| **Total** | **141** | **302** | **443** |
+| Private engagements | 101 | 207 | 308 |
+| **Total** | **141** | **307** | **448** |
 
 
 ## Selected Competition Results
@@ -80,6 +80,7 @@ My work spans competitive audits, private engagements, open-source contributions
 | Code4rena | TraitForge | **10th** | NFT / GameFi | 🟦 Solidity / EVM | 2 High, 5 Medium | [Report](https://code4rena.com/audits/2024-07-traitforge) |
 | Cantina | Velvet Capital | **11th** | DeFi / AMM | 🟦 Solidity / EVM | 1 High, 3 Medium | [Leaderboard](https://cantina.xyz/code/8cf9c7a0-a7a6-446a-8577-1e2c254eb5a8/overview/leaderboard) |
 | Cantina | DefiApp | **11th** | Yield farming | 🟦 Solidity / EVM | 1 High, 1 Medium | [Leaderboard](https://cantina.xyz/code/1b64737c-1373-4ecf-a179-4cd0d7b0b232/overview/leaderboard) |
+| Sherlock | Undisclosed Protocol | **11th** | DEX | 🟦 Solidity / EVM | 4 Low | - |
 | Cantina | YOLO Games | **14th** | GameFi | 🟦 Solidity / EVM | 1 Medium | [Leaderboard](https://cantina.xyz/code/a2c3cc6a-e384-495f-9751-5d7e657bc219/overview/leaderboard) |
 | Code4rena | UniStaker Infrastructure | **15th** | Staking | 🟦 Solidity / EVM | — | [Report](https://code4rena.com/reports/2024-02-uniswap-foundation) |
 | Cantina | Goat Tech | **15th** | GameFi / staking | 🟦 Solidity / EVM | 1 High, 3 Medium | [Leaderboard](https://cantina.xyz/code/f214cf86-cc80-40c0-a70b-e9bb25d7ac80/overview/leaderboard) |
@@ -90,8 +91,10 @@ My work spans competitive audits, private engagements, open-source contributions
 | Code4rena | Panoptic | **19th** | Options / perpetuals | 🟦 Solidity / EVM | 1 Medium | [Report](https://code4rena.com/audits/2024-04-panoptic) |
 | Code4rena | Chakra | **20th** | Settlement | 🟦 Solidity / EVM | 2 High, 2 Medium | [Report](https://code4rena.com/audits/2024-08-chakra) |
 | Code4rena | Vultisig | **21st** | Uniswap V3 integration | 🟦 Solidity / EVM | 2 Medium | [Report](https://code4rena.com/reports/2024-06-vultisig) |
+| Sherlock | Undisclosed Protocol | **23rd** | Uniswap V4 Hook | 🟦 Solidity / EVM | 2 Low | - |
 | Code4rena | Althea Liquid Infrastructure | **28th** | ERC-20 / infrastructure | 🟦 Solidity / EVM | 2 Medium | [Report](https://code4rena.com/audits/2024-02-althea-liquid-infrastructure) |
 | Code4rena | Revert Lend | **28th** | Lending | 🟦 Solidity / EVM | 2 Medium | [Report](https://code4rena.com/reports/2024-03-revert-lend) |
+| Sherlock | Undisclosed Protocol | **32nd** | Lending | 🟦 Solidity / EVM | 4 Medium | - |
 
 ### Secure3
 
@@ -153,6 +156,7 @@ The engagements below include independent work, guest-auditor roles, and reviews
 | Eco-Real | Cyfrin | ERC-20 | 🟦 Solidity / EVM | 0 | 0 | 1 | — |
 | Private | Cyfrin | Payment | 🟩 Solana / Rust | 0 | 0 | 0 | — |
 | [Securitize Jump Router Diff](https://www.securitize.io/) | Cyfrin | RWA | 🟩 Solana / Rust | 0 | 0 | 0 | — |
+| [Securitize SVM Vault Registrar](https://www.securitize.io/) | Cyfrin | RWA | 🟩 Solana / Rust | 0 | 0 | 1 | — |
 
 
 ### Burra Sec
@@ -222,7 +226,8 @@ The engagements below include independent work, guest-auditor roles, and reviews
 | Reserve | Pashov Audit Group | Swap | 🟦 Solidity / EVM | 0 | 0 | 1 | Private report |
 | Bio | Pashov Audit Group | - | 🟦 Solidity / EVM | 0 | 1 | 0 | Private report |
 | Tensora | Pashov Audit Group | Swap | 🟦 Solidity / EVM | 1 | 1 | 4 | Private report |
-
+| Undisclosed | Pashov Audit Group | StableCoin | 🟦 Solidity / EVM | 0 | 1 | 5 | Private report |
+| Undisclosed | Pashov Audit Group | ERC-20, Uniswap V3 | 🟦 Solidity / EVM | 0 | 0 | 2 | Private report |
 
 ### yAudit — Guest Auditor
 
